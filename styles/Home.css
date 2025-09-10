@@ -1,0 +1,61 @@
+body{
+      cursor: url('cursor-circle.png'), auto; /* תמונת עיגול שקופה עם מסגרת */
+
+}
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header {
+  position: fixed;   
+  top: 0;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px 15px 40px;
+  border-bottom: 1px solid #ddd;
+  z-index: 1000;
+  font-family: 'Georgia', serif;
+  margin-right: 40px;
+  padding-left: 10px;
+  
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #b08b4f; 
+}
+
+.logo img{
+    height: 25px;
+    width: auto;
+}
+
+.hashtag {
+  font-size: 1rem;
+  color: #444;
+}
+
+.menu {
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+
