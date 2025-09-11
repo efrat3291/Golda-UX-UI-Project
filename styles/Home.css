@@ -1,61 +1,499 @@
-body{
-      cursor: url('cursor-circle.png'), auto; /* תמונת עיגול שקופה עם מסגרת */
-
+body {
+    direction: rtl;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    cursor: url('../images/cursor-circle.png'), auto; /* וודא שהנתיב נכון, תיקנתי לדוגמה */
 }
+
+/* Hero Video */
 .hero {
-  position: relative;
-  height: 100vh;
-  width: 100%;
-  overflow: hidden;
+    position: relative;
+    height: 100vh; /* ברירת מחדל למסכים גדולים */
+    width: 100%;
+    overflow: hidden;
 }
 
 .hero-video {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* וודא שהסרטון מכסה את כל שטח ה-hero */
 }
 
+/* Header */
 .header {
-  position: fixed;   
-  top: 0;
-  width: 100%;
-  background-color: white;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 20px 15px 40px;
-  border-bottom: 1px solid #ddd;
-  z-index: 1000;
-  font-family: 'Georgia', serif;
-  margin-right: 40px;
-  padding-left: 10px;
-  
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px 15px 10px;
+    border-bottom: 1px solid #ddd;
+    z-index: 1000;
+    font-family: 'Georgia', serif;
 }
 
-.logo {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: #b08b4f; 
-}
-
-.logo img{
+.logo img {
     height: 25px;
     width: auto;
 }
 
 .hashtag {
-  font-size: 1rem;
-  color: #444;
+    font-size: 1rem;
+    color: #444;
+}
+
+/* Menu Hamburger */
+.menu-toggle {
+    display: none;
 }
 
 .menu {
-  font-size: 1rem;
-  font-weight: bold;
-  cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Menu Overlay */
+.menu-overlay {
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(212, 205, 170, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    transition: top 0.5s ease-in-out;
+}
+
+.overlay-nav a {
+    display: block;
+    font-size: 2rem;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    transition: color 0.3s;
+    font-family: 'Lobster Two', cursive;
+}
+
+.overlay-nav a:hover {
+    color: #f8f5f0;
+}
+
+.menu-toggle:checked~.menu-overlay {
+    top: 0;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-btn:hover {
+    color: #f8f5f0;
+}
+
+/* יש לוודא שהקוד הזה מחליף את כל קוד הבאנר הקופץ הקיים ב-CSS */
+.side-popup-banner {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 280px; /* החזרה לגודל נוח יותר */
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    z-index: 9999; /* הופך את הבאנר לשכבה הגבוהה ביותר */
+    transition: transform 0.6s ease-out, opacity 0.6s ease-out;
+}
+
+/* Initial state - hidden and off-screen to the right */
+.side-popup-banner.hidden {
+    transform: translateX(120%);
+    opacity: 0;
+}
+
+/* Final state - visible and in position */
+.side-popup-banner.visible {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* Close button */
+.side-popup-banner .close-btn {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #999;
+    z-index: 10;
+}
+
+.side-popup-banner .close-btn:hover {
+    color: #000;
+}
+
+/* Banner image */
+.side-popup-banner img {
+    width: 100%; /* התמונה תתאים את עצמה לגודל הקונטיינר */
+    height: auto;
+    display: block;
+}
+
+/* Text content */
+.side-popup-banner .banner-text {
+    padding: 20px;
+    text-align: center;
+}
+
+.side-popup-banner h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.5rem;
+    color: #0a4039;
+}
+
+.side-popup-banner p {
+    margin: 0 0 15px 0;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #444;
+}
+
+.side-popup-banner a {
+    display: inline-block;
+    background-color: #d4cd71;
+    color: #0a4039;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.side-popup-banner a:hover {
+    background-color: #c0b965;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .side-popup-banner {
+        width: 250px;
+    }
+    .side-popup-banner h3 {
+        font-size: 1.3rem;
+    }
+    .side-popup-banner p {
+        font-size: 0.9rem;
+    }
+}
+/* Best Sellers Banner */
+.bestsellers-banner {
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.bestsellers-banner img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Image Slider */
+.slider {
+    position: relative;
+    max-width: 900px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.slides img {
+    display: none;
+    width: 100%;
+    height: auto;
+}
+
+.slides img.active {
+    display: block;
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.prev {
+    left: 15px;
+}
+
+.next {
+    right: 15px;
+}
+
+.prev:hover,
+.next:hover {
+    background: rgba(141, 149, 109, 0.8);
+}
+
+/* Flavours Slider */
+.flavours-section {
+    margin: 30px auto;
+    width: 90%;
+    text-align: center;
+}
+
+.flavours-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.flavour-wrapper {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.flavour-slider {
+    display: flex;
+    gap: 20px;
+    animation: slide 15s linear infinite;
+}
+
+.flavour-item {
+    min-width: 180px;
+    background: #f8f5f0;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    flex-shrink: 0;
+    font-weight: bold;
+    color: #b08b4f;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.flavour-item:hover {
+    transform: scale(1.1);
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* Stores Banner Link */
+.stores-banner-link {
+    display: block;
+    width: 100%;
+    margin: 40px auto;
+}
+
+.stores-banner-link img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Footer */
+.footer {
+    background-color: #0a4039;
+    color: white;
+    padding: 40px 20px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-logo img {
+    height: 50px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-column h4 {
+    margin-bottom: 10px;
+}
+
+.footer-column a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-social a {
+    margin-right: 10px;
+}
+
+.footer-social img {
+    height: 25px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
 }
 
 
+/* For smaller screens (max-width: 768px) */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+        cursor: auto; /* Disables custom cursor for touch screens */
+    }
 
+    /* Adjust Header */
+    .header {
+        padding: 10px 15px;
+    }
+
+    .logo img {
+        height: 20px;
+    }
+
+    .hashtag {
+        font-size: 0.9rem;
+    }
+
+    .menu {
+        font-size: 0.9rem;
+    }
+
+    .hero{
+        height: 50vh;
+    }
+
+    /* Adjust Hero Video */
+    .hero-video {
+        height: 40vh;
+        object-fit: cover;
+    }
+
+    /* Adjust Sliders */
+    .slider {
+        margin: 30px auto;
+    }
+
+    .prev,
+    .next {
+        padding: 8px;
+        font-size: 0.8rem;
+    }
+
+    .flavours-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .flavour-item {
+        min-width: 150px;
+        padding: 15px;
+    }
+
+    .flavour-item p {
+        font-size: 0.9rem;
+    }
+
+    @keyframes slide {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-150%); } /* Slower slide for mobile */
+    }
+
+        .bestsellers-banner {
+        margin-top: -20px; /* מרווח שלילי כדי להעלות את הבאנר מעלה */
+    }
+
+    /* Adjust Banners */
+    .bestsellers-banner, .stores-banner-link {
+        margin: 25px auto;
+    }
+    
+    .bestsellers-banner img, .stores-banner-link img {
+        max-width: 100%;
+    }
+
+    /* Adjust Footer */
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer-column {
+        text-align: center;
+    }
+
+    .footer-social img {
+        height: 20px;
+    }
+}
+
+/* For very small screens (max-width: 480px) */
+@media (max-width: 480px) {
+    .hero-video {
+        height: 40vh;
+    }
+
+    .flavours-section h2 {
+        font-size: 1.3rem;
+    }
+}

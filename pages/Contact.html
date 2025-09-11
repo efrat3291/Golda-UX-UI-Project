@@ -1,11 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="../styles/Contact.css">
+    <link rel="icon" type="image/png" href="../images/icon.png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Contact</title>
 </head>
+
 <body>
-    
+    <header class="header">
+        <div class="logo">
+            <a href="Home.html">
+                <img src="../images/logo.png" alt="Golda Logo">
+            </a>
+        </div>
+        <div class="hashtag">#GoldaGlida</div>
+
+        <input type="checkbox" id="menuToggle" class="menu-toggle">
+        <label for="menuToggle" class="menu">MENU ☰</label>
+
+
+                <div class="menu-overlay">
+            <label for="menuToggle" class="close-btn">✖</label>
+
+            <nav class="overlay-nav">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="Stores.html">Stores</a>
+                <a href="Media.html">Gallery</a>
+                <a href="Information.html"> Q&A</a>
+                <a href="Contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- <div class="contact-banner">
+        <img src="images/contact.png" alt="צור קשר" />
+    </div> -->
+
+<div class="contact-form-container">
+    <h1>צור קשר עם גולדה</h1>
+    <p>מלא את הפרטים ונחזור אליך בהקדם!</p>
+
+    <form id="contactForm" class="contact-form">
+        <input type="text" name="name" placeholder="שם מלא" required />
+        <input type="email" name="email" placeholder="אימייל" required />
+        <input type="tel" name="phone" placeholder="טלפון" />
+        <textarea name="message" placeholder="הודעה" rows="6" required></textarea>
+        <button type="submit">שלח</button>
+    </form>
+
+    <div id="thankYouMessage" class="thank-you-message hidden">
+        <h2>תודה רבה!</h2>
+        <p>הפרטים נשלחו בהצלחה. נציג מטעמנו יחזור אליך בקרוב!</p>
+    </div>
+</div>
+
+ <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="../images/logo.png" alt="Golda Logo">
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <a href="Home.html">Home</a>
+                    <a href="About.html">About</a>
+                    <a href="Stores.html">Stores</a>
+                    <a href="Information.html">Q&A</a>
+                    <a href="Contact.html">Contact Us</a>
+                    <a href="Media.html">Gallery</a>
+                </div>
+                <div class="footer-column">
+                    <h4>עקבו אחרינו</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Golda Ice Cream. Built By Efrat
+        </div>
+    </footer>
+    <script src="../js/Contact.js"></script>
 </body>
+
 </html>

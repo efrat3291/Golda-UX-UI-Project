@@ -1,11 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="../styles/Media.css">
+    <link rel="icon" type="image/png" href="../images/icon.png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Gallery</title>
 </head>
+
 <body>
-    
+
+    <header class="header">
+        <div class="logo">
+            <a href="Home.html">
+                <img src="../images/logo.png" alt="Golda Logo">
+            </a>
+        </div>
+        <div class="hashtag">#GoldaGlida</div>
+
+        <input type="checkbox" id="menuToggle" class="menu-toggle">
+        <label for="menuToggle" class="menu">MENU ☰</label>
+
+                <div class="menu-overlay">
+            <label for="menuToggle" class="close-btn">✖</label>
+
+            <nav class="overlay-nav">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="Stores.html">Stores</a>
+                <a href="Media.html">Gallery</a>
+                <a href="Information.html"> Q&A</a>
+                <a href="Contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="gallery-banner">
+        <img src="../images/products.png" alt="Gallery Banner">
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+        <div class="gallery-item"><img src="../images/img1.png" alt="תמונה 1"></div>
+        <div class="gallery-item"><img src="../images/img2.jpg" alt="תמונה 2"></div>
+        <div class="gallery-item"><img src="../images/img3.png" alt="תמונה 3"></div>
+        <div class="gallery-item"><img src="../images/img4.png" alt="תמונה 4"></div>
+        <div class="gallery-item"><img src="../images/img5.png" alt="תמונה 5"></div>
+        <div class="gallery-item"><img src="../images/img6.png" alt="תמונה 6"></div>
+        <div class="gallery-item"><img src="../images/img7.png" alt="תמונה 7"></div>
+        <div class="gallery-item"><img src="../images/img8.png" alt="תמונה 8"></div>
+        <div class="gallery-item"><img src="../images/img9.png" alt="תמונה 9"></div>
+        <div class="gallery-item"><img src="../images/img10.png" alt="תמונה 10"></div>
+        <div class="gallery-item"><img src="../images/img11.png" alt="תמונה 11"></div>
+        <div class="gallery-item"><img src="../images/img12.png" alt="תמונה 12"></div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" src="" alt="">
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    </div>
+
+ <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="../images/logo.png" alt="Golda Logo">
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <a href="Home.html">Home</a>
+                    <a href="About.html">About</a>
+                    <a href="Stores.html">Stores</a>
+                    <a href="Information.html">Q&A</a>
+                    <a href="Contact.html">Contact Us</a>
+                    <a href="Media.html">Gallery</a>
+                </div>
+                <div class="footer-column">
+                    <h4>עקבו אחרינו</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Golda Ice Cream. Built By Efrat
+        </div>
+    </footer>
+    <script src="../js/Media.js"></script>
 </body>
+
 </html>

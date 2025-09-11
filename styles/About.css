@@ -1,0 +1,292 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    /* מונע גלישה אופקית */
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px 15px 10px;
+    border-bottom: 1px solid #ddd;
+    z-index: 1000;
+    font-family: 'Georgia', serif;
+}
+
+.logo img {
+    height: 25px;
+    width: auto;
+}
+
+.hashtag {
+    font-size: 1rem;
+    color: #444;
+}
+
+/* Menu Hamburger */
+.menu-toggle {
+    display: none;
+    /* מוסתר */
+}
+
+.menu {
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+/* Menu Overlay */
+.menu-overlay {
+    position: fixed;
+    top: -100%;
+    /* מתחיל מחוץ למסך */
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(212, 205, 170, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+
+    transition: top 0.5s ease-in-out;
+    /* אנימציה חלקה */
+}
+
+.overlay-nav a {
+    display: block;
+    font-size: 2rem;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    transition: color 0.3s;
+}
+
+.overlay-nav a:hover {
+    color: #f8f5f0;
+}
+
+/* מציג את התפריט כאשר ה-checkbox מסומן */
+.menu-toggle:checked~.menu-overlay {
+    top: 0;
+    /* גלילה פנימה */
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-btn:hover {
+    color: #f8f5f0;
+}
+
+.about-banner {
+    width: 100%;
+  display: flex;          /* מרכז עם flexbox */
+  justify-content: center;
+  margin-top: 80px;       /* כדי לא להיחתך מההדר הקבוע */
+  overflow: hidden;
+}
+
+.about-banner img {
+   max-width: 100%;        /* שהתמונה לא תגלוש */
+  height: auto;           /* גובה פרופורציונלי */
+  display: block;
+}
+
+.about-story {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e1e1e;
+    text-align: center; /* מרכז את כל הטקסט */
+    direction: rtl; /* שומר על כיוון עברי */
+}
+
+.about-story h2 {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-weight: normal;
+    color: #444;
+    margin-bottom: 0;
+    font-size: 1.5rem;
+    text-align: center; /* מרכז כותרת */
+}
+
+.about-story h1 {
+    font-family: 'Georgia', serif;
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #0a4039;
+    margin-top: 0;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    text-align: center; /* מרכז כותרת */
+}
+
+.about-story p {
+    font-size: 1.1rem;
+    line-height: 2;
+    text-align: center; /* מרכז פסקאות */
+}
+
+
+
+.footer {
+    background-color: #0a4039;
+    color: white;
+    padding: 40px 20px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-logo img {
+    height: 50px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-column h4 {
+    margin-bottom: 10px;
+}
+
+.footer-column a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-social a {
+    margin-right: 10px;
+}
+
+.footer-social img {
+    height: 25px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* -----------------------------------
+   Media Queries for Responsiveness
+   ----------------------------------- */
+
+/* For smaller screens (max-width: 768px) */
+@media (max-width: 768px) {
+    /* General styles for all pages */
+    body {
+        font-size: 14px;
+    }
+
+    /* Header */
+    .header {
+        padding: 10px 15px;
+    }
+    
+    .logo img {
+        height: 20px;
+    }
+    
+    .hashtag {
+        font-size: 0.9rem;
+    }
+
+    /* Menu & Overlay */
+    .menu {
+        font-size: 0.9rem;
+    }
+    
+    .overlay-nav a {
+        font-size: 1.5rem;
+        margin: 10px 0;
+    }
+
+    /* About Banner */
+    .about-banner {
+        margin-top: 60px; /* מרווח קטן יותר מההדר */
+    }
+    
+    .about-banner img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* About Story */
+    .about-story {
+        margin: 30px auto;
+        padding: 0 15px;
+    }
+    
+    .about-story h2 {
+        font-size: 1.2rem;
+    }
+
+    .about-story h1 {
+        font-size: 2rem;
+    }
+    
+    .about-story p {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    /* Footer */
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+}
+
+/* For very small screens (max-width: 480px) */
+@media (max-width: 480px) {
+    /* About Story */
+    .about-story h1 {
+        font-size: 1.5rem;
+    }
+    
+    .about-story p {
+        font-size: 0.9rem;
+    }
+}

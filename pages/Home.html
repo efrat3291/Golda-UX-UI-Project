@@ -1,26 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="../styles/Home.css">
+    <link rel="icon" type="image/png" href="../images/icon.png">
     <title>GOLDA</title>
 </head>
 
 <body>
     <header class="header">
         <div class="logo">
-            <img src="../images/logo.png" alt="Golda Logo">
+            <a href="Home.html">
+                <img src="../images/logo.png" alt="Golda Logo">
+            </a>
         </div>
         <div class="hashtag">#GoldaGlida</div>
-        <div class="menu">MENU ☰</div>
+
+        <input type="checkbox" id="menuToggle" class="menu-toggle">
+        <label for="menuToggle" class="menu">MENU ☰</label>
+
+
+        <div class="menu-overlay">
+            <label for="menuToggle" class="close-btn">✖</label>
+
+            <nav class="overlay-nav">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="Stores.html">Stores</a>
+                <a href="Media.html">Gallery</a>
+                <a href="Information.html"> Q&A</a>
+                <a href="Contact.html">Contact Us</a>
+            </nav>
+        </div>
     </header>
+
+    <div class="side-popup-banner hidden" id="popupBanner">
+        <button class="close-btn" onclick="closeBanner()">✖</button>
+        <img src="../images/banner.png" alt="Special Offer">
+    </div>
+
     <div class="hero">
         <video autoplay muted loop class="hero-video">
             <source src="../images/golda_video.mp4" type="video/mp4" />
         </video>
     </div>
+
+    <div class="bestsellers-banner">
+        <img src="../images/BestSeller.png" alt="Best Sellers">
+    </div>
+
+
+    <section class="slider">
+        <div class="slides">
+            <img src="../images/slide1.png" class="active" alt="תמונה 1">
+            <img src="../images/slide2.png" alt="תמונה 2">
+            <img src="../images/slide3.png" alt="תמונה 3">
+            <img src="../images/slide4.png" alt="תמונה 4">
+            <img src="../images/slide5.png" alt="תמונה 5">
+            <img src="../images/slide6.png" alt="תמונה 6">
+            <img src="../images/slide7.png" alt="תמונה 7">
+            <img src="../images/slide8.png" alt="תמונה 8">
+            <img src="../images/slide9.png" alt="תמונה 9">
+            <img src="../images/slide10.png" alt="תמונה 10">
+        </div>
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    </section>
+
+    <section class="flavours-section">
+        <h2>הטעמים שלנו</h2>
+        <div class="flavour-wrapper">
+            <div class="flavour-slider">
+                <div class="flavour-item">
+                    <img src="../images/1.png" alt="גלידת שוקולד">
+                    <p>שוקולד</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/2.png" alt="גלידת וניל">
+                    <p>וניל</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/3.png" alt="גלידת תות">
+                    <p>תות</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/5.png" alt="סורבה לימון">
+                    <p>לימון</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/6.png" alt="גלידת קרמל מלוח">
+                    <p>קרמל מלוח</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/7.png" alt="סורבה מנגו">
+                    <p>מנגו</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/8.png" alt="גלידת שוקולד">
+                    <p>שוקולד</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/9.png" alt="גלידת וניל">
+                    <p>וניל</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/10.png" alt="גלידת תות">
+                    <p>תות</p>
+                </div>
+                <div class="flavour-item">
+                    <img src="../images/11.png" alt="גלידת פיסטוק">
+                    <p>פיסטוק</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <a href="Stores.html" class="stores-banner-link">
+        <img src="../images/stores.png" alt="לחצו למציאת הסניף הקרוב">
+    </a>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="../images/logo.png" alt="Golda Logo">
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <a href="Home.html">Home</a>
+                    <a href="About.html">About</a>
+                    <a href="Stores.html">Stores</a>
+                    <a href="Information.html">Q&A</a>
+                    <a href="Contact.html">Contact Us</a>
+                    <a href="Media.html">Gallery</a>
+                </div>
+                <div class="footer-column">
+                    <h4>עקבו אחרינו</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Golda Ice Cream. Built By Efrat
+        </div>
+    </footer>
+    <script src="../js/home.js"></script>
 </body>
 
 </html>
