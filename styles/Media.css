@@ -1,7 +1,7 @@
 body {
   margin: 0;
   padding: 0;
-  overflow-x: hidden; /* מונע גלילה אופקית */
+  overflow-x: hidden;
 }
 
 .header {
@@ -28,22 +28,19 @@ body {
   color: #444;
 }
 
-/* Menu Hamburger */
 .menu-toggle {
-    display: none; /* מוסתר */
+    display: none;
 }
 
 .menu {
   font-size: 1rem;
   font-weight: bold;
   cursor: pointer;
-  
 }
 
-/* Menu Overlay */
 .menu-overlay {
     position: fixed;
-    top: -100%; /* מתחיל מחוץ למסך */
+    top: -100%;
     left: 0;
     width: 100%;
     height: 100%;
@@ -53,8 +50,7 @@ body {
     justify-content: center;
     align-items: center;
     z-index: 2000;
-
-    transition: top 0.5s ease-in-out; /* אנימציה חלקה */
+    transition: top 0.5s ease-in-out;
 }
 
 .overlay-nav a {
@@ -70,9 +66,8 @@ body {
     color: #f8f5f0;
 }
 
-/* מציג את התפריט כאשר ה-checkbox מסומן */
 .menu-toggle:checked ~ .menu-overlay {
-    top: 0; /* גלילה פנימה */
+    top: 0;
 }
 
 .close-btn {
@@ -89,9 +84,8 @@ body {
     color: #f8f5f0;
 }
 
-
 .gallery-banner {
-  margin-top: 80px; /* גובה ההדר שלך, תשחקי אם צריך */
+  margin-top: 80px;
   width: 100%;
   height: 320px;
   background-image: url('../images/banner.jpg');
@@ -101,7 +95,7 @@ body {
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  text-align: center;;
+  text-align: center;
 }
 
 .gallery-banner img {
@@ -115,21 +109,21 @@ body {
   color: white;
   font-size: 3rem;
   font-family: 'Georgia', serif;
-  background-color: rgba(0,0,0,0.4); /* שקיפות מעטה כדי להבליט את הטקסט */
+  background-color: rgba(0,0,0,0.4);
   padding: 20px 40px;
   border-radius: 10px;
 }
 
 .gallery {
-  max-width: 1200px;   /* רוחב מקסימלי */
-  margin: auto;        /* מרכז את התוכן */
+  max-width: 1200px;
+  margin: auto;
   column-count: 4;
   column-gap: 15px;
   padding: 20px;
 }
 
 .gallery-item {
-  display: inline-block; /* חובה כדי שיעבוד נכון */
+  display: inline-block;
   margin-bottom: 15px;
   width: 100%;
   border-radius: 10px;
@@ -137,8 +131,8 @@ body {
 }
 
 .gallery-item img {
-  width: 100%;  /* מותאם לרוחב העמודה */
-  height: auto; /* שומר על פרופורציה מקורית */
+  width: 100%;
+  height: auto;
   cursor: pointer;
   transition: transform 0.3s;
 }
@@ -147,14 +141,13 @@ body {
   transform: scale(1.05);
 }
 
-/* התאמות למסכים קטנים */
 @media (max-width: 992px) {
   .gallery { column-count: 2; }
 }
 @media (max-width: 600px) {
   .gallery { column-count: 1; }
 }
-/* Lightbox */
+
 .lightbox {
   display: none;
   position: fixed;
@@ -237,7 +230,6 @@ body {
     white-space: pre-line;
 }
 
-
 .footer {
     background-color: #0a4039;
     color: white;
@@ -292,18 +284,11 @@ body {
     opacity: 0.8;
 }
 
-/* -----------------------------------
-   Media Queries for Responsiveness
-   ----------------------------------- */
-
-/* For smaller screens (max-width: 768px) */
 @media (max-width: 768px) {
-    /* General styles for all pages */
     body {
         font-size: 14px;
     }
 
-    /* Header */
     .header {
         padding: 10px 15px;
     }
@@ -316,7 +301,6 @@ body {
         font-size: 0.9rem;
     }
 
-    /* Menu & Overlay */
     .menu {
         font-size: 0.9rem;
     }
@@ -326,7 +310,6 @@ body {
         margin: 10px 0;
     }
 
-    /* Gallery Banner */
     .gallery-banner {
         margin-top: 60px;
         height: 200px;
@@ -337,7 +320,6 @@ body {
         padding: 15px 30px;
     }
 
-    /* Gallery - Column Count */
     .gallery {
         column-count: 2;
         column-gap: 10px;
@@ -348,17 +330,15 @@ body {
         margin-bottom: 10px;
     }
 
-    /* Lightbox */
     .lightbox-img {
         max-width: 95%;
         max-height: 95%;
     }
 
-    /* הפיכת החיצים לגלויים ושינוי גודלם */
     .lightbox button {
-        display: block; /* הופך את הכפתורים לגלויים */
+        display: block;
         top: 50%;
-        font-size: 1.2rem; /* הקטנת גודל החץ */
+        font-size: 1.2rem;
         padding: 8px;
     }
 
@@ -371,7 +351,6 @@ body {
         font-size: 1.5rem;
     }
 
-    /* Footer */
     .footer-top {
         flex-direction: column;
         align-items: center;
@@ -386,7 +365,6 @@ body {
     }
 }
 
-/* For very small screens (max-width: 480px) */
 @media (max-width: 480px) {
     .gallery-banner h1 {
         font-size: 1.5rem;

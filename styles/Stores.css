@@ -22,22 +22,19 @@
   color: #444;
 }
 
-/* Menu Hamburger */
 .menu-toggle {
-    display: none; /* מוסתר */
+    display: none;
 }
 
 .menu {
   font-size: 1rem;
   font-weight: bold;
   cursor: pointer;
-  
 }
 
-/* Menu Overlay */
 .menu-overlay {
     position: fixed;
-    top: -100%; /* מתחיל מחוץ למסך */
+    top: -100%;
     left: 0;
     width: 100%;
     height: 100%;
@@ -47,8 +44,7 @@
     justify-content: center;
     align-items: center;
     z-index: 2000;
-
-    transition: top 0.5s ease-in-out; /* אנימציה חלקה */
+    transition: top 0.5s ease-in-out;
 }
 
 .overlay-nav a {
@@ -64,9 +60,8 @@
     color: #f8f5f0;
 }
 
-/* מציג את התפריט כאשר ה-checkbox מסומן */
 .menu-toggle:checked ~ .menu-overlay {
-    top: 0; /* גלילה פנימה */
+    top: 0;
 }
 
 .close-btn {
@@ -83,15 +78,12 @@
     color: #f8f5f0;
 }
 
-
-/* כללי לעמוד הסניפים */
 .stores-page {
-    padding-top: 100px; /* רווח מההדר הקבוע */
+    padding-top: 100px;
     background-color: #f8f5f0;
     min-height: 100vh;
 }
 
-/* כותרת עליונה של הסניפים */
 .stores-header {
     text-align: center;
     padding: 20px;
@@ -119,7 +111,7 @@
 }
 
 .stores-header h1::before {
-    content: '📍'; /* אייקון המיקום */
+    content: '📍';
     position: absolute;
     bottom: -15px;
     left: 50%;
@@ -129,7 +121,7 @@
 }
 
 .stores-banner {
-  margin-top: 80px; /* גובה ההדר שלך, תשחקי אם צריך */
+  margin-top: 80px;
   width: 100%;
   height: 320px;
   background-image: url('../images/stores.png');
@@ -153,19 +145,17 @@
   color: white;
   font-size: 3rem;
   font-family: 'Georgia', serif;
-  background-color: rgba(0,0,0,0.4); /* שקיפות מעטה כדי להבליט את הטקסט */
+  background-color: rgba(0,0,0,0.4);
   padding: 20px 40px;
   border-radius: 10px;
 }
 
-/* כללי לעמוד הסניפים */
 .stores-page {
-    padding-top: 100px; /* רווח מההדר הקבוע */
+    padding-top: 100px;
     background-color: #f8f5f0;
     min-height: 100vh;
 }
 
-/* כותרת עליונה של הסניפים */
 .stores-header {
     text-align: center;
     padding: 20px;
@@ -193,7 +183,7 @@
 }
 
 .stores-header h1::before {
-    content: '📍'; /* אייקון המיקום */
+    content: '📍';
     position: absolute;
     bottom: -15px;
     left: 50%;
@@ -202,7 +192,6 @@
     color: #d4cd71;
 }
 
-/* קונטיינר הסניפים (האקורדיון) */
 .stores-container {
     max-width: 800px;
     margin: 40px auto;
@@ -232,7 +221,6 @@
     outline: none;
 }
 
-/* אייקון הפלוס בצד ימין */
 .plus-icon {
     font-size: 2rem;
     color: #999;
@@ -244,14 +232,13 @@
     justify-content: center;
     align-items: center;
     transition: transform 0.3s ease;
-    margin-left: 15px; /* מרווח מהטקסט */
+    margin-left: 15px;
 }
 
 .store-button.active .plus-icon {
     transform: rotate(45deg);
 }
 
-/* שם הסניף והעיר */
 .store-name h2 {
     font-family: 'Georgia', serif;
     font-size: 1.1rem;
@@ -266,7 +253,6 @@
     margin: 5px 0 0;
 }
 
-/* תגית "NEW" */
 .new-label {
     background-color: #d4cd71;
     color: #0a4039;
@@ -278,7 +264,6 @@
     transform: rotate(-10deg);
 }
 
-/* תוכן האקורדיון - פרטי הסניף */
 .store-details {
     background-color: #f9f9f9;
     padding: 0 10px;
@@ -297,12 +282,11 @@
     border-bottom: none;
 }
 
-/* מראה האקורדיון הפתוח */
 .store-details.active {
-    max-height: 200px; /* או כל גובה מתאים אחר */
+    max-height: 200px;
     padding: 15px 10px;
 }
-/* קונטיינר הסניפים (האקורדיון) */
+
 .stores-container {
     max-width: 800px;
     margin: 40px auto;
@@ -332,7 +316,6 @@
     outline: none;
 }
 
-/* אייקון הפלוס בצד ימין */
 .plus-icon {
     font-size: 2rem;
     color: #999;
@@ -344,14 +327,13 @@
     justify-content: center;
     align-items: center;
     transition: transform 0.3s ease;
-    margin-left: 15px; /* מרווח מהטקסט */
+    margin-left: 15px;
 }
 
 .store-button.active .plus-icon {
     transform: rotate(45deg);
 }
 
-/* שם הסניף והעיר */
 .store-name h2 {
     font-family: 'Georgia', serif;
     font-size: 1.1rem;
@@ -366,7 +348,6 @@
     margin: 5px 0 0;
 }
 
-/* תגית "NEW" */
 .new-label {
     background-color: #d4cd71;
     color: #0a4039;
@@ -378,7 +359,6 @@
     transform: rotate(-10deg);
 }
 
-/* תוכן האקורדיון - פרטי הסניף */
 .store-details {
     background-color: #f9f9f9;
     padding: 0 10px;
@@ -397,9 +377,8 @@
     border-bottom: none;
 }
 
-/* מראה האקורדיון הפתוח */
 .store-details.active {
-    max-height: 200px; /* או כל גובה מתאים אחר */
+    max-height: 200px;
     padding: 15px 10px;
 }
 
@@ -457,18 +436,11 @@
     opacity: 0.8;
 }
 
-/* -----------------------------------
-   Media Queries for Responsiveness
-   ----------------------------------- */
-
-/* For smaller screens (max-width: 768px) */
 @media (max-width: 768px) {
-    /* General styles for all pages */
     body {
         font-size: 14px;
     }
 
-    /* Header */
     .header {
         padding: 10px 15px;
     }
@@ -481,7 +453,6 @@
         font-size: 0.9rem;
     }
 
-    /* Menu & Overlay */
     .menu {
         font-size: 0.9rem;
     }
@@ -491,7 +462,6 @@
         margin: 10px 0;
     }
 
-    /* Stores Banner */
     .stores-banner {
         margin-top: 60px;
         height: 200px;
@@ -502,12 +472,10 @@
         padding: 15px 30px;
     }
 
-    /* Stores Header (Title) */
     .stores-header h1 {
         font-size: 1.2rem;
     }
 
-    /* Stores Container (Accordion) */
     .stores-container {
         margin: 20px auto;
         padding: 0 10px;
@@ -527,7 +495,6 @@
         font-size: 1.5rem;
     }
     
-    /* Footer */
     .footer-top {
         flex-direction: column;
         align-items: center;
@@ -542,7 +509,6 @@
     }
 }
 
-/* For very small screens (max-width: 480px) */
 @media (max-width: 480px) {
     .stores-banner h1 {
         font-size: 1.5rem;

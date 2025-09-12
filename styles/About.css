@@ -2,7 +2,6 @@ body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
-    /* מונע גלישה אופקית */
 }
 
 .header {
@@ -29,10 +28,10 @@ body {
     color: #444;
 }
 
-/* Menu Hamburger */
+
 .menu-toggle {
     display: none;
-    /* מוסתר */
+    
 }
 
 .menu {
@@ -42,11 +41,10 @@ body {
     
 }
 
-/* Menu Overlay */
+
 .menu-overlay {
     position: fixed;
     top: -100%;
-    /* מתחיל מחוץ למסך */
     left: 0;
     width: 100%;
     height: 100%;
@@ -58,7 +56,6 @@ body {
     z-index: 2000;
 
     transition: top 0.5s ease-in-out;
-    /* אנימציה חלקה */
 }
 
 .overlay-nav a {
@@ -74,10 +71,9 @@ body {
     color: #f8f5f0;
 }
 
-/* מציג את התפריט כאשר ה-checkbox מסומן */
+
 .menu-toggle:checked~.menu-overlay {
     top: 0;
-    /* גלילה פנימה */
 }
 
 .close-btn {
@@ -96,15 +92,14 @@ body {
 
 .about-banner {
     width: 100%;
-  display: flex;          /* מרכז עם flexbox */
   justify-content: center;
-  margin-top: 80px;       /* כדי לא להיחתך מההדר הקבוע */
+  margin-top: 80px;       
   overflow: hidden;
 }
 
 .about-banner img {
-   max-width: 100%;        /* שהתמונה לא תגלוש */
-  height: auto;           /* גובה פרופורציונלי */
+   max-width: 100%;        
+  height: auto;           
   display: block;
 }
 
@@ -114,8 +109,8 @@ body {
     padding: 0 20px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #1e1e1e;
-    text-align: center; /* מרכז את כל הטקסט */
-    direction: rtl; /* שומר על כיוון עברי */
+    text-align: center; 
+    direction: rtl; 
 }
 
 .about-story h2 {
@@ -125,7 +120,7 @@ body {
     color: #444;
     margin-bottom: 0;
     font-size: 1.5rem;
-    text-align: center; /* מרכז כותרת */
+    text-align: center;
 }
 
 .about-story h1 {
@@ -136,13 +131,13 @@ body {
     margin-top: 0;
     margin-bottom: 30px;
     letter-spacing: 2px;
-    text-align: center; /* מרכז כותרת */
+    text-align: center; 
 }
 
 .about-story p {
     font-size: 1.1rem;
     line-height: 2;
-    text-align: center; /* מרכז פסקאות */
+    text-align: center; 
 }
 
 
@@ -201,18 +196,13 @@ body {
     opacity: 0.8;
 }
 
-/* -----------------------------------
-   Media Queries for Responsiveness
-   ----------------------------------- */
 
-/* For smaller screens (max-width: 768px) */
 @media (max-width: 768px) {
-    /* General styles for all pages */
+    
     body {
         font-size: 14px;
     }
 
-    /* Header */
     .header {
         padding: 10px 15px;
     }
@@ -225,7 +215,6 @@ body {
         font-size: 0.9rem;
     }
 
-    /* Menu & Overlay */
     .menu {
         font-size: 0.9rem;
     }
@@ -235,9 +224,8 @@ body {
         margin: 10px 0;
     }
 
-    /* About Banner */
     .about-banner {
-        margin-top: 60px; /* מרווח קטן יותר מההדר */
+        margin-top: 60px; 
     }
     
     .about-banner img {
@@ -245,7 +233,6 @@ body {
         height: auto;
     }
 
-    /* About Story */
     .about-story {
         margin: 30px auto;
         padding: 0 15px;
@@ -264,7 +251,7 @@ body {
         line-height: 1.8;
     }
 
-    /* Footer */
+
     .footer-top {
         flex-direction: column;
         align-items: center;
@@ -279,9 +266,9 @@ body {
     }
 }
 
-/* For very small screens (max-width: 480px) */
+
 @media (max-width: 480px) {
-    /* About Story */
+ 
     .about-story h1 {
         font-size: 1.5rem;
     }

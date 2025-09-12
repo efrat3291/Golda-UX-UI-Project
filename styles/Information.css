@@ -1,13 +1,13 @@
-/* כללי */
+
 body {
-    direction: rtl; /* בגלל שהטקסט בעברית */
+    direction: rtl; 
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f8f5f0; /* צבע רקע עדין */
+    background-color: #f8f5f0; 
 }
 
-/* כותרת עליונה (Header) */
+
 .header {
     position: fixed;
     top: 0;
@@ -32,7 +32,6 @@ body {
     color: #444;
 }
 
-/* תפריט המבורגר (Menu Hamburger) */
 .menu-toggle {
     display: none;
 }
@@ -44,7 +43,6 @@ body {
     
 }
 
-/* תפריט שכבה (Menu Overlay) */
 .menu-overlay {
     position: fixed;
     top: -100%;
@@ -91,8 +89,7 @@ body {
     color: #f8f5f0;
 }
 
-/* באנר דף שאלות נפוצות */
-/* באנר דף שאלות נפוצות */
+
 .faq-banner {
     background-image: url('../images/questions.png'); 
     background-size: cover;
@@ -102,12 +99,12 @@ body {
     color: white;
     padding: 120px 20px 60px 20px;
     text-align: center;
-    margin-top: -10px; /* תיקון מיקום מתחת להדר */
-    position: relative; /* חשוב כדי לשלוט בשכבות */
+    margin-top: -10px; 
+    position: relative; 
     z-index: 1; 
 }
 
-/* שכבת צבע שחורה חצי שקופה על התמונה */
+
 .faq-banner::before {
     content: '';
     position: absolute;
@@ -115,13 +112,13 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.3); /* שחור עם 30% שקיפות */
-    z-index: -1; /* כדי שהשכבה תהיה מתחת לטקסט */
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: -1; 
 }
 
 .faq-banner h1,
 .faq-banner p {
-    position: relative; /* כדי שהטקסט יהיה מעל שכבת השקיפות */
+    position: relative; 
     z-index: 2;
 }
 
@@ -136,7 +133,7 @@ body {
     opacity: 0.9;
 }
 
-/* קונטיינר אקורדיון */
+
 .faq-container {
     max-width: 800px;
     margin: 40px auto;
@@ -148,7 +145,7 @@ body {
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     margin-bottom: 15px;
-    overflow: hidden; /* מבטיח שהתוכן לא יחרוג מהפינות המעוגלות */
+    overflow: hidden; 
     transition: box-shadow 0.3s ease;
 }
 
@@ -182,7 +179,7 @@ body {
 }
 
 .accordion-button.active .icon {
-    transform: rotate(45deg); /* סיבוב האייקון ל-X */
+    transform: rotate(45deg); 
 }
 
 .accordion-content {
@@ -200,7 +197,7 @@ body {
     line-height: 1.6;
 }
 
-/* פוטר (Footer) */
+
 .footer {
     background-color: #0a4039;
     color: white;
@@ -256,7 +253,7 @@ body {
     opacity: 0.8;
 }
 
-/* התאמה למובייל */
+
 @media (max-width: 768px) {
     .faq-banner {
         padding: 100px 20px 40px 20px;
@@ -271,18 +268,12 @@ body {
     }
 }
 
-/* -----------------------------------
-   Media Queries for Responsiveness
-   ----------------------------------- */
 
-/* For smaller screens (max-width: 768px) */
 @media (max-width: 768px) {
-    /* General styles for all pages */
     body {
         font-size: 14px;
     }
 
-    /* Header */
     .header {
         padding: 10px 15px;
     }
@@ -295,7 +286,6 @@ body {
         font-size: 0.9rem;
     }
 
-    /* Menu & Overlay */
     .menu {
         font-size: 0.9rem;
     }
@@ -305,7 +295,6 @@ body {
         margin: 10px 0;
     }
     
-    /* FAQ Banner */
     .faq-banner {
         padding: 80px 20px 40px 20px;
     }
@@ -318,7 +307,6 @@ body {
         font-size: 0.9rem;
     }
 
-    /* Accordion Container */
     .faq-container {
         margin: 20px auto;
         padding: 0 10px;
@@ -338,7 +326,7 @@ body {
         font-size: 0.9rem;
     }
 
-    /* Footer */
+ 
     .footer-top {
         flex-direction: column;
         align-items: center;
@@ -353,7 +341,7 @@ body {
     }
 }
 
-/* For very small screens (max-width: 480px) */
+
 @media (max-width: 480px) {
     .faq-banner h1 {
         font-size: 1.5rem;

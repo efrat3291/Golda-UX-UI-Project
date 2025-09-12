@@ -1,4 +1,4 @@
-/* כללי */
+
 body {
     direction: rtl;
     margin: 0;
@@ -6,7 +6,6 @@ body {
     background-color: #f8f5f0;
 }
 
-/* כותרת עליונה (Header) */
 .header {
     position: fixed;
     top: 0;
@@ -31,7 +30,6 @@ body {
     color: #444;
 }
 
-/* תפריט המבורגר (Menu Hamburger) */
 .menu-toggle {
     display: none;
 }
@@ -43,7 +41,6 @@ body {
     
 }
 
-/* תפריט שכבה (Menu Overlay) */
 .menu-overlay {
     position: fixed;
     top: -100%;
@@ -90,7 +87,6 @@ body {
     color: #f8f5f0;
 }
 
-/* באנר דף יצירת קשר (Contact Banner) */
 .contact-banner img {
     width: 100%;
     max-height: 300px;
@@ -99,18 +95,17 @@ body {
     margin: 0 auto;
 }
 
-/* קונטיינר הטופס */
+
 .contact-form-container {
     max-width: 600px;
     margin: 40px auto;
-    padding: 20px 15px; /* הגדלתי את הריפוד כדי להכיל את התמונה */
+    padding: 20px 15px; 
     text-align: center;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     position: relative;
     min-height: 450px;
 
-    /* הוספת תמונת הרקע והצל */
-    background-image: url('../images/light-bg.png'); /* שנה את הנתיב לשם הקובץ והמיקום שלך */
+    background-image: url('../images/light-bg.png'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -132,10 +127,10 @@ body {
     margin-bottom: 20px;
 }
 
-/* טופס יצירת קשר והודעת תודה */
+
 .contact-form,
 .thank-you-message {
-    background-color: rgba(255, 255, 255, 0.9); /* רקע מעט שקוף */
+    background-color: rgba(255, 255, 255, 0.9); 
     padding: 20px;
     border-radius: 10px;
 }
@@ -167,7 +162,7 @@ body {
     background-color: #156658;
 }
 
-/* אפקטים של מעבר */
+
 .contact-form {
     transition: opacity 0.6s ease-in-out, visibility 0.6s;
 }
@@ -209,7 +204,7 @@ body {
     color: #444;
 }
 
-/* כותרת תחתונה (Footer) */
+
 .footer {
     background-color: #0a4039;
     color: white;
