@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     storeButtons.forEach(button => {
         button.addEventListener('click', function () {
-            // סגירת כל שאר האקורדיונים
+            
             const parentItem = this.closest('.store-item');
             document.querySelectorAll('.store-item').forEach(item => {
                 if (item !== parentItem) {
@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             });
 
-            // פתיחת/סגירת האקורדיון הנוכחי
+          
             parentItem.classList.toggle('active');
             const content = this.nextElementSibling;
             if (content.style.maxHeight) {

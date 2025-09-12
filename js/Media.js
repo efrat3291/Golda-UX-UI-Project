@@ -7,7 +7,6 @@
 
   let currentIndex = 0;
 
-  // פתיחת lightbox על תמונה
   galleryItems.forEach((img, index) => {
     img.addEventListener('click', () => {
       currentIndex = index;
@@ -16,14 +15,12 @@
     });
   });
 
-  // פונקציה שמציגה תמונה לפי אינדקס
   function showImage(index) {
     lightboxImg.src = galleryItems[index].src;
   }
 
-  // חצים
   prevBtn.addEventListener('click', (e) => {
-    e.stopPropagation(); // שלא יסגור את הלייטבוקס
+    e.stopPropagation(); 
     currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
     showImage(currentIndex);
   });
@@ -34,7 +31,6 @@
     showImage(currentIndex);
   });
 
-  // סגירה
   closeBtn.addEventListener('click', () => {
     lightbox.style.display = 'none';
   });
